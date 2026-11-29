@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f6ff;
+    color: #222;
+    transition: 0.3s;
+}
+
+/* Navbar */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: white;
+}
+
+.logo {
+    color: #7554e8;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: #333;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background-color: #7554e8;
+    color: white;
+    cursor: pointer;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 70px 8%;
+    background: linear-gradient(135deg, #e9e2ff, #e3f1ff);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #7554e8;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #7554e8;
+}
+
+.description {
+    line-height: 1.7;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+#message {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #7554e8;
+}
+
+/* Services */
+
+.services {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 32px;
+}
+
+.subheading {
+    color: #777;
+    margin: 12px 0 35px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    flex: 1;
+    padding: 35px 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #0000000d;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #7554e8;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    background: #222;
+    color: white;
+    padding: 22px;
+}
+
+/* Dark mode */
+
+.dark {
+    background-color: #171722;
+    color: white;
+}
+
+.dark nav {
+    background-color: #242432;
+}
+
+.dark nav a {
+    color: white;
+}
+
+.dark .hero {
+    background: linear-gradient(135deg, #29243f, #202d42);
+}
+
+.dark .description,
+.dark .card p {
+    color: #ccc;
+}
+
+.dark .card {
+    background-color: #292938;
+}
+
+.dark .subheading {
+    color: #ccc;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
