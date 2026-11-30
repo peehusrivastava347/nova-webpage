@@ -15,7 +15,6 @@ themeBtn.addEventListener("click", function() {
 });
 
 
-// Explore button
 
 const exploreBtn = document.getElementById("exploreBtn");
 const message = document.getElementById("message");
@@ -27,7 +26,6 @@ exploreBtn.addEventListener("click", function() {
 });
 
 
-// Dynamic greeting
 
 const hour = new Date().getHours();
 
