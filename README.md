@@ -1,3 +1,3 @@
-**Name: ** Peehu Srivastava 
+**Name:** Peehu Srivastava 
 
 **University** GLA University
